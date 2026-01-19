@@ -1,4 +1,4 @@
 - [[Quick Start]]
 - [[HPC Through Pixi]]
-- [[Python Through Pixi]]
+- [[VSCode Through Pixi]]
 - [[RStudio Through Pixi]]
