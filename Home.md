@@ -25,6 +25,18 @@ Pixi is a core-platform package and environment manager designed to create fully
 
 - **Task Execution:** Pixi can define and run standardized project tasks without requiring manual activation steps.
 
+- **Cross-Language and IDE Support:** Pixi supports Python, R, Rust, and other languages with simple implementations to facilitate usage with IDEs such as VSCode and RStudio
+
+## Documentation
+
+- [Quick Start and Installation](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/Quick-Start)
+
+- [Using Pixi on an HPC](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/HPC-Through-Pixi)
+
+- [Using Pixi with Python / VSCode](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/VSCode-Through-Pixi)
+
+- [Using Pixi with R / RStudio](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/RStudio-Through-Pixi)
+
 
 
 
