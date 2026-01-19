@@ -1,3 +1,7 @@
+# Scope
+
+This vignette provides a step-by-step guide to initialize and manage a Pixi environment (initialization, adding dependencies, and activation / running processes through the environment.) Before starting this vignette, make sure you have completed the [Quick Start](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/Quick-Start) guide for installation and setup. 
+
 ## Initializing the Pixi Environment
 
 To initialize a pixi environment you can run 1 of the following commands:
@@ -45,7 +49,7 @@ The fields you will mostly edit are:
 > **Pixi has a dedicated `pypi-dependencies table to manage packages from PyPI**
 
 ```
-## This is how the toml file will look
+**This is how the toml file will look:**
 
 authors = ["mikemartinez99 <mike.j.martinez99@gmail.com>"]
 channels = ["conda-forge"]          #! Add channels here
@@ -83,7 +87,7 @@ pixi add --pypi "pixi add --pypi "mypkg @ git+https://github.com/myuser/myrepo.g
 
 ## Activating the Environments 
 
-There are different ways to interact with the environment. 
+There are different ways to interact with the environment (also see [HPC Through Pixi Vignette](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/HPC-Through-Pixi)
 
 #### Project Local Shell
 
