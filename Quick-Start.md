@@ -1,0 +1,43 @@
+**Author**: Mike Martinez M.S.
+
+
+# Installations and prerequisites
+
+
+> [!IMPORTANT]
+> **Pixi is already installed on Discovery in GMBSR's `shared-software` folder, but needs to be added to `$PATH`.**
+> **Pixi also needs to be installed *locally* for RStudio projects**
+
+
+#### Remote configuration
+
+```
+echo 'export PATH="/dartfs-hpc/rc/lab/G/GMBSR_bioinfo/misc/shared-
+software:$PATH"' >> ~/.bashrc
+
+source ~/.bashrc
+```
+
+#### Local Installation
+
+**(Linux/macOS):**
+
+```
+curl -fsSL https://pixi.sh/install.sh | sh
+```
+
+If your system does not use curl, you can use `wget` or `brew`
+
+```
+wget -qO- https://pixi.sh/install.sh | sh
+```
+
+```
+brew install pixi
+```
+
+**Windows**
+
+```
+winget install prefix-dev.pixi
+```
