@@ -1,4 +1,5 @@
 - [[Quick Start]]
+- [[Pixi Basics]]
 - [[HPC Through Pixi]]
 - [[VSCode Through Pixi]]
 - [[RStudio Through Pixi]]
