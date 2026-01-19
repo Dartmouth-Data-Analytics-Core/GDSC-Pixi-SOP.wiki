@@ -5,6 +5,8 @@ This vignette covers how to run Python code in Pixi and how to use your Pixi env
 > [!IMPORTANT]
 > To use VSCode through Pixi, you **must** specify `ipykernel` as a dependency.
 
+
+## explain ssh connection to HPC !!!!
 ## Adding Environment as a Kernel
 
 1. Install ipykernel in your pixi environment
