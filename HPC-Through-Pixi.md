@@ -1,4 +1,8 @@
-#### Project Local Shell
+# Scope
+
+This vignette demonstrates how to use Pixi environments to facilitate running code interactively or via an HPC scheduler like SLURM. Pixi provides a lightweight, declarative system to ensure that all commands, scripts, and analyses are run in a consistent and reproducible environment. 
+
+## Project Local Shell
 
 To activate a project-local shell (similar to `conda activate`), run the following command from within the pixi folder:
 
@@ -7,7 +11,7 @@ To activate a project-local shell (similar to `conda activate`), run the followi
 pixi shell
 ```
 
-#### Execute Commands Locally
+## Execute Commands Locally
 
 Commands and scripts can be ran directly in the environment (similar to `singularity exec`).
 
@@ -16,7 +20,7 @@ Commands and scripts can be ran directly in the environment (similar to `singula
 pixi run ../code/alignReads.sh
 ```
 
-#### Using Pixi Environments with SLURM
+## Using Pixi Environments with SLURM
 
 sbatch scripts can be used in the same way, however rather than sourcing and activating the environment how you would with conda, you replace your script call with the `pixi run` command. Below is an example SBATCH script.
 
@@ -49,7 +53,7 @@ pixi run ../code/alignReads.sh
 Reproducible tasks can be defined in the `toml` under the `tasks` section. These can be script calls, installations (*Note*, this will come in handy for R package installation), and more.
 
 ```
-# TOML File
+**TOML File**
 
 authors = ["mikemartinez99 <mike.j.martinez99@gmail.com>"]
 channels = ["conda-forge", "bioconda"]
