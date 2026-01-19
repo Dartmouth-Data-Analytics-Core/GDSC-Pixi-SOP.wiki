@@ -7,9 +7,10 @@
 
 </div>
 
-## What is Pixi
+## What is Pixi?
 
 Pixi is a core-platform package and environment manager designed to create fully reproducible software environments for scientific and data-driven projects. Pixi uses Conda-style packages (e.g. from conda-forge, bioconda, and PyPI) but defines environments, dependencies, and tasks declaratively in a single project file (`pixi.toml`). This allows projects to be installed and executed consistently across users, machines, and computing environments (local systems, HPC clusters.) Additionally, Pixi is built utilizing the `UV` solver (built in Rust) to increase environment solve times by an order of magnitude compared to Conda or Mamba. 
+
 
 ## Key Characteristics
 
