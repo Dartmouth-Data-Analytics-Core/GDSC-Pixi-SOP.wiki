@@ -1,3 +1,4 @@
+- [[Home]]
 - [[Quick Start]]
 - [[Pixi Basics]]
 - [[HPC Through Pixi]]
