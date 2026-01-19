@@ -1,4 +1,53 @@
+If using Pixi on VSCode for interactive python coding, take the following steps:
 
+1. Install ipykernel in your pixi environment
+
+```
+pixi add ipykernel
+```
+
+2. Run this command after activating the shell 
+
+```
+pixi shell
+python -m ipykernel install --user --name=alignment --display-name "Pixi:
+aligment"
+```
+
+(**Note**, this command can be put under tasks in the `toml` to act as an alias of sorts) (example below)
+
+```
+authors = ["mikemartinez99 <mike.j.martinez99@gmail.com>"]
+channels = ["conda-forge", "bioconda"]
+name = "alignment"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+qc = "python ../code/qc.py"
+kernel = "python -m ipykernel install --user --name=alignment --display-name 'Pixi: aligment'"
+
+[dependencies]
+samtools="*"
+fastqc="*"
+multiqc="*"    
+```
+
+Then we can run the task:
+
+```
+pixi run kernel
+```
+
+3. Run your python code interactively by specifying run blocks in your .py file using `#%%`. Hit `run block`. This should open an interactive window. In the top right hand corner, click "select kernel" --> Jupyter Kernels --> refresh (if needed) and select your kernel. 
+
+You can also install packages through notebook blocks using Jupyters "!" syntax:
+
+```
+!pixi add numpy pandas matplotlib
+```
+
+## Real Project Example in Python
 1. Navigate to the project directory on Discovery/Andes/Polaris. Initialize a pixi directory and provide it a name.
 
 ```
