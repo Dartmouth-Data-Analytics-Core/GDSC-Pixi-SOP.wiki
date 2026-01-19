@@ -1,10 +1,15 @@
+# Scope
+
+This vignette explains how to install R packages (particularly those hosted through Bioconductor) and run RStudio through a Pixi environment. This is a slightly more involved process, but ensures reproducibility. 
+
 > [!IMPORTANT]
-> **Running RStudio through pixi is a bit more complicated. For starters, if you are running RStudio locally while referencing project paths from GMBSR as it is mounted (eg., from `/Volumes/`) your pixi environment *needs to be made locally, not on a Dartmouth HPC*. For this, I recommend having a folder somewhere on your mac called where project environments will be stored. This allows you to run RStudio locally and still document your project. Thank's to Pixi's multi-platform support, the environment can be replicated across machines and you can still use the networked folders on Discovery localled by mounting.**
+> This vignette assumes you are running RStudio *locally* while referencing project paths from a mounted GMBSR folder (eg., from `/Volumes/`).
+> **Your pixi environment *needs to be made locally, not on a Dartmouth HPC***. For this, I recommend having a folder somewhere on your mac where R project environments will be stored. This allows you to run RStudio locally and still document your project.**
 
 
-#### Adding RStudio Task
+## Adding RStudio Task
 
-To run RStudio through a pixi environment, add the following task to your `toml`
+To run RStudio through a pixi environment, add the following task to your `toml`. This command will open your local RStudio window. This `pixi.toml` file **needs to be on your local machine**
 
 ```
 authors = ["mikemartinez99 <mike.j.martinez99@gmail.com>"]
@@ -34,6 +39,8 @@ Then you can run the task to open a new RStudio window:
 pixi run rstudio
 ```
 
+### Adding R Packages
+
 Any packages installed within your session will be added to your pixi folder's R library and will be accessible in future sessions, but **will not** be explicitly added to the `toml` or lock-file. To reflect R packages in these files, you need to install directly through pixi or through the `toml`. However, installing R packages on pixi is simple *if* the package is hosted on CRAN (i.e. Seurat.) To install a cran package, one can simply do:
 
 ```
@@ -42,9 +49,12 @@ pixi add r-Seurat
 
 R packages hosted on Github or Bioconductor can also be installed (with some caveats)
 
-#### Bioconda Recipies
+### Bioconda Recipies
 
-Bioconductor packages can be installed directly through the `toml` like a normal python package or CRAN package as long as they have a bioconda recipie. Bioconda needs to be specified as a channel. Bioconda recipies for R-bioconductor packages use the prefic `bioconductor-packagename> all lowercase. An example is below:
+> [!IMPORTANT] 
+> Bioconductor is not natively supported through Pixi, but bioconductor packages can be installed *if* there is an associated **bioconda recipie**. For this, ensure you have `bioconda` specified in your channels, and use the `bioconductor-packagename` nomenclature in the dependencies section (all lowercase).
+
+
 
 In this example, we install an R package from github, R packages from CRAN, and R packages from bioconductor (through bioconda)
 
@@ -73,7 +83,7 @@ bioconductor-annotationdbi="*"
 
 ```
 
- #### Task Installation
+ ### Task Installation
 
 Task installation is helpful for packages that are only available on github repositories. 
 
@@ -97,11 +107,19 @@ devtools::install_github("mikemartinez99/RGenEDA")
 Then run with `pixi run install-git`
 
 > [!IMPORTANT]
-> **If you set an installation task for bioconductor packages, it is imperative that you set `ask=FALSE` as bioconductor installations often prompt users for input regarding package version updates. If you do not do this, your script will time-out waiting for user input. The same is true for `repos = ...`**
+> If you set an installation task for bioconductor packages, it is imperative that you set `ask=FALSE` as bioconductor installations often prompt users for input regarding package version updates. If you do not do this, your script will time-out waiting for user input. The same is true for `repos = ...`
 
-> [!WARNING]
-> **Pixi currently does not support bioconductor natively. Some bioconductor packages will work by either installing interactively, or through a task, but not all are guarenteed to work. The best work around to have these packages installed and documented in the toml and lock is to find a bioconda recipie and install through the toml (see real world example below**
+## Connecting to an R-Project on Discovery
 
+1. Initialize a Pixi environment **locally** in a reliable folder where other environments live (best to separate by client and project.) `cd` into the newly created pixi environment, modify the `pixi.toml` by adding dependencies and install using `pixi install`.
+
+2. Mount Discovery (GMBSR_bioinfo) to your local machine using `smb://dartfs-hpc.dartmouth.edu/rc/lab/G/GMBSR_bioinfo/`
+
+3. Open RStudio locally and initialize a new Rproject (`.Rproj). Assuming a project folder exists on Discovery, point the location of the new `.Rproj` to the necessary mounted folder (e.g., `/Volumes/GMBSR_bioinfo/Labs/malaney/251201-Malaney-Lymphoma-Signature/251201-Malaney-Lymphoma-Signature.Rproj`)
+
+4. In your `pixi.toml` (which is *local*), add an RStudio task to open the `.Rproj` you just created using `rstudio = "open -n -a Rstudio /Volumes/GMBSR_bioinfo/Labs/malaney/251201-Malaney-Lymphoma-Signature/251201-Malaney-Lymphoma-Signature.Rproj"`
+
+5. When the project is completed, be sure to add your local `pixi.toml` and `pixi.lock` to the associated remote folder **and** push to the associated GitHub repository.
 
 ## Real Project Example in R
 
