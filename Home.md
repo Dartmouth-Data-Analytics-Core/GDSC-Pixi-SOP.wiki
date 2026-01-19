@@ -31,6 +31,8 @@ Pixi is a core-platform package and environment manager designed to create fully
 
 - [Quick Start and Installation](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/Quick-Start)
 
+- [Pixi Basics](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/Pixi-Basics)
+
 - [Using Pixi on an HPC](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/HPC-Through-Pixi)
 
 - [Using Pixi with Python / VSCode](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/VSCode-Through-Pixi)
