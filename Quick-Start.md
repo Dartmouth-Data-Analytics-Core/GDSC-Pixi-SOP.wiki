@@ -1,15 +1,15 @@
-**Author**: Mike Martinez M.S.
+# Scope
 
+This vignette covers how to install and configure Pixi both on an HPC and locally **(both are required for usage for GDSC Projects)**.
 
-# Installations and prerequisites
-
+## Installations and prerequisites
 
 > [!IMPORTANT]
 > **Pixi is already installed on Discovery in GMBSR's `shared-software` folder, but needs to be added to `$PATH`.**
 > **Pixi also needs to be installed *locally* for RStudio projects**
 
 
-#### Remote configuration
+### Remote configuration
 
 ```
 echo 'export PATH="/dartfs-hpc/rc/lab/G/GMBSR_bioinfo/misc/shared-
@@ -18,7 +18,7 @@ software:$PATH"' >> ~/.bashrc
 source ~/.bashrc
 ```
 
-#### Local Installation
+### Local Installation
 
 **(Linux/macOS):**
 
