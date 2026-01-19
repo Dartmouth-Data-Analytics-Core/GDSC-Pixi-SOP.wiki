@@ -2,6 +2,8 @@
 
 This vignette covers how to install and configure Pixi both on an HPC and locally **(both are required for usage for GDSC Projects)**.
 
+## explain when working in both python and R
+
 ## Installations and prerequisites
 
 > [!IMPORTANT]
