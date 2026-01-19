@@ -1,4 +1,11 @@
-If using Pixi on VSCode for interactive python coding, take the following steps:
+# Scope
+
+This vignette covers how to run Python code in Pixi and how to use your Pixi environment interactively as a kernel on VSCode.
+
+> [!IMPORTANT]
+> To use VSCode through Pixi, you **must** specify `ipykernel` as a dependency.
+
+## Adding Environment as a Kernel
 
 1. Install ipykernel in your pixi environment
 
@@ -6,7 +13,7 @@ If using Pixi on VSCode for interactive python coding, take the following steps:
 pixi add ipykernel
 ```
 
-2. Run this command after activating the shell 
+2. Run this command after activating the shell (change `name` to whatever you like)
 
 ```
 pixi shell
@@ -39,7 +46,9 @@ Then we can run the task:
 pixi run kernel
 ```
 
-3. Run your python code interactively by specifying run blocks in your .py file using `#%%`. Hit `run block`. This should open an interactive window. In the top right hand corner, click "select kernel" --> Jupyter Kernels --> refresh (if needed) and select your kernel. 
+3a. Run your python code interactively by specifying run blocks in your `.py` file using `#%%`. Hit `run block`. This should open an interactive window. 
+
+3b. In the top right hand corner, click "select kernel" --> Jupyter Kernels --> refresh (if needed) and select your kernel. 
 
 You can also install packages through notebook blocks using Jupyters "!" syntax:
 
