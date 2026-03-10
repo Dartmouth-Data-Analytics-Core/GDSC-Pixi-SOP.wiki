@@ -25,7 +25,7 @@ pixi install
 
 ```
 pixi shell
-python -m ipykernel install --user --name=alignment --display-name "Pixi:alignment"
+python -m ipykernel install --user --name=alignment --display-name "Pixi:alignment --sys-prefix"
 ```
 
 (**Note**, this command can be put under tasks in the `toml` to act as an alias of sorts) (example below)
