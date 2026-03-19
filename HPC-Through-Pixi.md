@@ -1,6 +1,6 @@
 # Scope
 
-This vignette demonstrates how to use Pixi environments to facilitate running code interactively or via an HPC scheduler like SLURM. Pixi provides a lightweight, declarative system to ensure that all commands, scripts, and analyses are run in a consistent and reproducible environment. 
+This vignette demonstrates how to use Pixi workspaces to facilitate running code interactively or via an HPC scheduler like SLURM. Pixi provides a lightweight, declarative system to ensure that all commands, scripts, and analyses are run in a consistent and reproducible environment. 
 
 ## Project Local Shell
 
@@ -13,16 +13,16 @@ pixi shell
 
 ## Execute Commands Locally
 
-Commands and scripts can be ran directly in the environment (similar to `singularity exec`).
+Commands and scripts can be ran directly in the workspace (similar to `singularity exec`).
 
 ```
 # From any folder, as long as pixi shell has been activated
 pixi run ../code/alignReads.sh
 ```
 
-## Using Pixi Environments with SLURM
+## Using Pixi Workspaces with SLURM
 
-sbatch scripts can be used in the same way, however rather than sourcing and activating the environment how you would with conda, you replace your script call with the `pixi run` command. Below is an example SBATCH script.
+sbatch scripts can be used in the same way, however rather than sourcing and activating the workspace how you would with conda, you replace your script call with the `pixi run` command. Below is an example SBATCH script.
 
 ```
 #!/bin/bash
