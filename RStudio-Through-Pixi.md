@@ -9,7 +9,7 @@ This vignette explains how to install R packages (particularly those hosted thro
 
 ## Adding RStudio Task
 
-To run RStudio through a pixi environment, add the following task to your `toml`. This command will open your local RStudio window. This `pixi.toml` file **needs to be on your local machine**
+To run RStudio through a pixi workspace, add the following task to your `toml`. This command will open your local RStudio window. This `pixi.toml` file **needs to be on your local machine**
 
 ```
 authors = ["mikemartinez99 <mike.j.martinez99@gmail.com>"]
@@ -111,7 +111,7 @@ Then run with `pixi run install-git`
 
 ## Connecting to an R-Project on Discovery
 
-1. Initialize a Pixi environment **locally** in a reliable folder where other environments live (best to separate by client and project.) `cd` into the newly created pixi environment, modify the `pixi.toml` by adding dependencies and install using `pixi install`.
+1. Initialize a Pixi workspace **locally** in a reliable folder where other environments live (best to separate by client and project.) `cd` into the newly created pixi workspace, modify the `pixi.toml` by adding dependencies and install using `pixi install`.
 
 2. Mount Discovery (GMBSR_bioinfo) to your local machine using `smb://dartfs-hpc.dartmouth.edu/rc/lab/G/GMBSR_bioinfo/`
 
