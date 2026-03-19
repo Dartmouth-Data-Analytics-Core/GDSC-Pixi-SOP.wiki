@@ -9,16 +9,16 @@
 
 ## What is Pixi?
 
-Pixi is a core-platform package and environment manager designed to create fully reproducible software environments for scientific and data-driven projects. Pixi uses Conda-style packages (e.g. from conda-forge, bioconda, and PyPI) but defines environments, dependencies, and tasks declaratively in a single project file (`pixi.toml`). This allows projects to be installed and executed consistently across users, machines, and computing environments (local systems, HPC clusters.) Additionally, Pixi is built utilizing the `UV` solver (built in Rust) to increase environment solve times by an order of magnitude compared to Conda or Mamba. 
+Pixi is a core-platform package and environment manager designed to create fully reproducible software environments and workspaces for scientific and data-driven projects. Pixi uses Conda-style packages (e.g. from conda-forge, bioconda, and PyPI) but defines "workspaces" (environments), dependencies, and tasks declaratively in a single project file (`pixi.toml`). This allows projects/dependencies to be installed and executed consistently across users, machines, and computing environments (local systems, HPC clusters.) Additionally, Pixi is built utilizing the `UV` solver (built in Rust) to increase environment solve times by an order of magnitude compared to Conda or Mamba. 
 
 
 ## Key Characteristics
 
-- **Reproducibility:** Environments are locked using a `pixi.lock` file, guaranteeing identical package versions across platforms.
+- **Reproducibility:** Workspaces are locked using a `pixi.lock` file, guaranteeing identical package versions across platforms.
 
-- **Project-Scoped:** Each project defines its own environment, avoiding conflicts, environment redundancy, or environment drift.
+- **Project-Scoped:** Each project defines its own workspace, avoiding conflicts, environment redundancy, or environment drift.
 
-- **Software storage:** Each software is installed once and pulled from a local cache anytime it is installed in another pixi environment. This reduces the massive storage burden imposed by conda installations.
+- **Software storage:** Each software is installed once and pulled from a local cache anytime it is installed in another pixi workspace. This reduces the massive storage burden imposed by conda installations.
 
 - **Declarative Configurations:** Dependencies, platforms, and tasks are defined explicitly in `pixi.toml`, which serves as a single source of truth.
 
@@ -34,7 +34,7 @@ Pixi is a core-platform package and environment manager designed to create fully
 
 - [Pixi Basics](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/Pixi-Basics)
 
-- [Creating Modular Pixi Environments](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/Modular-Pixi-Environments)
+- [Creating Modular Pixi Workspaces (multi environments)](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/Modular-Pixi-Environments)
 
 - [Using Pixi on an HPC](https://github.com/Dartmouth-Data-Analytics-Core/GDSC-Pixi-SOP/wiki/HPC-Through-Pixi)
 
