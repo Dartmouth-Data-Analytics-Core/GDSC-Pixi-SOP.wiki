@@ -49,7 +49,7 @@ Projects that span both Python and R often have different execution requirements
 
 **Recommended Practice**
 
-- Maintain separate Pixi environments for Python (HPC) and R (local), where each environment should have its own `pixi.lock` and `pixi.toml`.
+- Maintain separate Pixi workspaces for Python (HPC) and R (local), where each environment should have its own `pixi.lock` and `pixi.toml`.
 
 - Upon project completion, be sure to move the local Pixi files for RStudio to the remote directory / associated GitHub repository to an `envs/` folder within your working directory.
 
