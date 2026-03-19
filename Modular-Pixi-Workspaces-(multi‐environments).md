@@ -1,6 +1,6 @@
 ## Feature Blocks
 
-Feature blocks are a way to organize dependencies into **logical groups (modules)**. This allows you to build modular, reusable environments tailored to different stages of a workflow. Instead of installing dependencies into one large environment, feature blocks let you separate tools by purpose (e.g., QC, alignment, visualization), improving clarity, reproducibility, and maintainability. Pixi uses a three-level structure. 
+Feature blocks are a way to organize dependencies into **logical groups (modules)**. This allows you to build modular, reusable sub-environments in a pixi workspace tailored to different stages of a workflow. Instead of installing dependencies into one large environment, feature blocks let you separate tools by purpose (e.g., QC, alignment, visualization), improving clarity, reproducibility, and maintainability. Pixi uses a three-level structure. 
 
 **environment --> feature(s) --> dependencies**
 
