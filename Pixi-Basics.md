@@ -20,7 +20,7 @@ pixi init alignment
 cd alignment
 ```
 
-## Adding Software to the Environment 
+## Adding Software to the Pixi Environment 
 
 Tools and software can be added to the Pixi environment:
 
