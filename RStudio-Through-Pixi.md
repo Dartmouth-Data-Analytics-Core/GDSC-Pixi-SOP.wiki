@@ -47,7 +47,7 @@ Any packages installed within your session will be added to your pixi folder's R
 pixi add r-Seurat
 ```
 
-R packages hosted on Github or Bioconductor can also be installed (with some caveats)
+R packages hosted on Github or Bioconductor can also be installed (with some caveats). 
 
 ### Bioconda Recipies
 
@@ -82,6 +82,15 @@ bioconductor-annotationdbi="*"
 "bioconductor-org.hs.eg.db"="*"
 
 ```
+
+> [!IMPORTANT]
+> Many bioconductor packages are installed as package shells with post-scripts that control the payload. Pixi does not automatically run post-scripts, but this setting can be changed locally (project-specific) or globally, for all Pixi environments. 
+
+```shell
+pixi config set --global run-post-link-scripts insecure
+```
+
+This helps to ensure seamless installation of all your packages.
 
  ### Task Installation
 
