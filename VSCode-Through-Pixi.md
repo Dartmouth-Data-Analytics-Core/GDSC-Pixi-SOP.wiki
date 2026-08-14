@@ -28,8 +28,6 @@ pixi shell
 python -m ipykernel install --user --name=alignment --display-name "Pixi:alignment --sys-prefix"
 ```
 
-(**Note**, this command can be put under tasks in the `toml` to act as an alias of sorts) (example below)
-
 ```
 authors = ["mikemartinez99 <mike.j.martinez99@gmail.com>"]
 channels = ["conda-forge", "bioconda"]
@@ -39,7 +37,7 @@ version = "0.1.0"
 
 [tasks]
 qc = "python ../code/qc.py"
-kernel = "python -m ipykernel install --user --name=alignment --display-name 'Pixi: aligment'"
+
 
 [dependencies]
 samtools="*"
@@ -47,11 +45,6 @@ fastqc="*"
 multiqc="*"    
 ```
 
-Then we can run the task:
-
-```
-pixi run kernel
-```
 
 4a. Run your python code interactively by specifying run blocks in your `.py` file using `#%%`. Hit `run block`. This should open an interactive window. 
 
@@ -86,8 +79,6 @@ name = "multivelo"
 platforms = ["linux-64"]
 version = "0.1.0"
 
-[tasks]
-kernel = "python -m ipykernel install --user --name multivelo-pixi --display-name 'Python (MultiVelo Pixi)'"
 
 [dependencies]
 python = "3.11.*"
@@ -102,12 +93,14 @@ loompy = ">=3.0.8,<4"
 ```
 pixi install
 pixi shell
-```
-
-4. Run the `kernel` task to register the Jupyter kernel
 
 ```
-pixi run kernel
+
+4. Run the `kernel` command
+
+```
+python -m ipykernel install --user --name=Multivelo --display-name "Pixi:Multivelo --sys-prefix"
+exit
 ```
 
 5. In VS Code or Jupyter, select “Python (MultiVelo Pixi)” from the available kernel list.
